@@ -1,0 +1,1 @@
+sqlcmd -S DESKTOP-D3CIV0Q\SQLEXPRESS -i borrarBI.sql -a 32767 -o resultado_output.txt
